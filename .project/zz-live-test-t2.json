@@ -1,0 +1,16 @@
+{
+ "slug": "zz-live-test-t2",
+ "name": "zz-live-test-t2",
+ "goal": "Live test of T2; delete at once.",
+ "repo": "Offline-llm-test",
+ "status": "planning",
+ "created": "2026-12-31T12:25:18.699Z",
+ "updated": "2026-12-31T12:25:18.699Z",
+ "tasks": [],
+ "decisions": [],
+ "next": "Agree the plan with the user, then checkpoint status active",
+ "last_sha": "92d1c8cf1d433ffbb6c8047756f1ac7c76b8b780",
+ "log": [],
+ "notes": [],
+ "plan": "Temporary test of per-repo state."
+}
